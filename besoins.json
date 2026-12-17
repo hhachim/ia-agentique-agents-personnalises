@@ -1,6 +1,6 @@
 {
-  "relecteur": ["à compléter"],
-  "documentaliste": ["à compléter"],
-  "testeur": ["à compléter"],
-  "traducteur": ["à compléter"]
+  "relecteur": ["read", "search"],
+  "documentaliste": ["read", "search", "edit"],
+  "testeur": ["read", "execute"],
+  "traducteur": []
 }
